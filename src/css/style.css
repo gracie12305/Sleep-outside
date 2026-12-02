@@ -90,7 +90,7 @@ p {
   margin-top: -1.3em;
 }
 
-.logo--square > div {
+.logo--square>div {
   margin-top: -1.7em;
 }
 
@@ -260,4 +260,59 @@ button {
 footer {
   font-size: var(--small-font);
   padding: 1em;
+}
+
+#back-to-top {
+  display: block;
+  margin: 15px auto 0;
+  padding: 10px 16px;
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#back-to-top:hover {
+  background-color: var(--tertiary-color);
+}
+
+/* Dataset activity styling */
+#items {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+}
+
+#items li {
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#items li[data-category="fruit"] {
+  background-color: lightyellow;
+}
+
+#items li[data-category="vegetable"] {
+  background-color: lightgreen;
+}
+
+#items li[data-category="dairy"] {
+  background-color: lightblue;
+}
+
+#items li:hover {
+  opacity: 0.8;
+}
+
+#details {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  max-width: 400px;
 }
