@@ -67,4 +67,21 @@ function addProductToCart(product) {
 
 }
 
+// add listener to Add to Cart button
+document
+  .getElementById('addToCart')
+  .addEventListener('click', addToCartHandler);
+
+const backToTopButton = document.querySelector('#back-to-top');
+
+if (backToTopButton) {
+  backToTopButton.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth',
+    });
+  });
+}
+
 init(); // Re-initialize to update the cart count in the header
+
