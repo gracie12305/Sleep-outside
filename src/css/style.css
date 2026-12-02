@@ -94,6 +94,16 @@ p {
   margin-top: -1.7em;
 }
 
+.checkout-logo {
+  width: 300px;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.checkout-logo a {
+  white-space: nowrap;
+}
+
 /* utility classes */
 .highlight {
   color: var(--tertiary-color);
@@ -260,7 +270,8 @@ button {
 footer {
   font-size: var(--small-font);
   padding: 1em;
-}
+  
+  }
 
 #back-to-top {
   display: block;
